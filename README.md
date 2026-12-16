@@ -14,6 +14,11 @@ The look and feel (theme, icons, Stockholm skyline) is reused from the World Tou
 ## Deploy as a Databricks App
     databricks bundle deploy -p <profile> && databricks bundle run dug_genie_ontology -p <profile>
 
+## Publish on GitHub Pages
+`.github/workflows/pages.yml` publishes `app/static` on every push to `main`.
+One-time setup: repo **Settings → Pages → Source: GitHub Actions**.
+Site URL: https://diggibyte.github.io/ontology_demo/
+
 ## Presenting
 Slide mode is on by default: each chapter is split into sections, one per screen.
 - → / PageDown / Space (or a presenter clicker): next section, then the next chapter

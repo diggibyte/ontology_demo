@@ -6,6 +6,7 @@
     { id: "context", label: "The context layer", nav: "03 Context layer" },
     { id: "ontorank", label: "OntoRank", nav: "04 OntoRank" },
     { id: "demo", label: "Live demo", nav: "05 Demo" },
+    { id: "join", label: "Join the community", nav: "Join" },
   ];
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];

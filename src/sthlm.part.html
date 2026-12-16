@@ -1,0 +1,31 @@
+    <svg class="sthlm" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Stockholm skyline with City Hall, Gamla Stan, Riddarholmen Church and a ferry on the water">
+      <defs>
+        <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sk-s1"/><stop offset=".65" class="sk-s2"/><stop offset="1" class="sk-s3"/></linearGradient>
+        <linearGradient id="waterG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sk-w1"/><stop offset="1" class="sk-w2"/></linearGradient>
+        <linearGradient id="auroraG" x1="0" x2="1"><stop offset="0" stop-color="#00A972" stop-opacity="0"/><stop offset=".3" stop-color="#00D68F"/><stop offset=".65" stop-color="#4FA3FF"/><stop offset="1" stop-color="#B57BFF" stop-opacity="0"/></linearGradient>
+        <filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+        <filter id="ripple"><feTurbulence type="fractalNoise" baseFrequency="0.01 0.18" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+        <clipPath id="waterClip"><rect x="0" y="460" width="1200" height="140"/></clipPath>
+      </defs>
+      <rect width="1200" height="462" fill="url(#skyG)"/>
+      <g class="stars" id="stars"></g>
+      <path transform="translate(0 70)" class="aurora" filter="url(#blur18)" fill="url(#auroraG)" d="M0 120 C 200 30 400 170 600 90 S 1000 30 1200 110 L1200 160 C 1000 100 800 200 600 145 S 200 110 0 175Z"/>
+      <circle class="orb" cx="900" cy="150" r="32"/>
+      <g class="clouds">
+        <g class="cloud"><ellipse cx="200" cy="80" rx="60" ry="16"/><ellipse cx="230" cy="68" rx="34" ry="18"/><ellipse cx="180" cy="72" rx="26" ry="13"/></g>
+        <g class="cloud c2"><ellipse cx="600" cy="50" rx="80" ry="14"/><ellipse cx="630" cy="40" rx="38" ry="16"/></g>
+      </g>
+      <g class="birds" transform="translate(0 120)"><path class="bird" d="M300 70 q6 -6 12 0 q6 -6 12 0"/><path class="bird" d="M330 58 q5 -5 10 0 q5 -5 10 0"/><path class="bird" d="M318 86 q4 -4 8 0 q4 -4 8 0"/></g>
+      <use href="#city" x="0" y="182" width="1200" height="280"/>
+      <rect x="0" y="460" width="1200" height="140" fill="url(#waterG)"/>
+      <g clip-path="url(#waterClip)" class="reflection"><g filter="url(#ripple)"><use href="#city" x="0" y="182" width="1200" height="280" transform="matrix(1 0 0 -1 0 924)"/></g></g>
+      <path class="wave" d="M0 490 Q 150 484 300 490 T 600 490 T 900 490 T 1200 490"/>
+      <path class="wave w2" d="M0 525 Q 150 519 300 525 T 600 525 T 900 525 T 1200 525"/>
+      <path class="wave" d="M0 565 Q 150 559 300 565 T 600 565 T 900 565 T 1200 565"/>
+      <g class="ferry"><g transform="translate(0 480)">
+        <rect class="boat-stack" x="44" y="-30" width="8" height="14" rx="1"/><rect class="boat-stripe" x="44" y="-30" width="8" height="4"/>
+        <rect class="boat-cabin" x="18" y="-18" width="62" height="12" rx="2"/>
+        <g class="boat-win"><rect x="24" y="-15" width="6" height="5" rx="1"/><rect x="34" y="-15" width="6" height="5" rx="1"/><rect x="44" y="-15" width="6" height="5" rx="1"/><rect x="54" y="-15" width="6" height="5" rx="1"/><rect x="64" y="-15" width="6" height="5" rx="1"/></g>
+        <path class="boat-hull" d="M0 -6 H100 L90 10 H8Z"/><rect class="boat-stripe" x="4" y="0" width="92" height="3"/>
+      </g></g>
+    </svg>

@@ -1,0 +1,14 @@
+bundle:
+  name: dug-genie-ontology
+
+resources:
+  apps:
+    dug_genie_ontology:
+      name: dug-genie-ontology
+      description: "Stockholm Databricks User Group: Turning Business Knowledge into Trusted Context with Genie Ontology."
+      source_code_path: ./app
+
+targets:
+  dev:
+    default: true
+    # Pick the workspace with a CLI profile at deploy time: databricks bundle deploy -p <profile>

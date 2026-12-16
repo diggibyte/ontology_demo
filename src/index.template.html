@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Genie Ontology | Stockholm Databricks User Group</title>
+<script>
+  (function(){try{var t=localStorage.getItem("dug.theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="dark";}})();
+</script>
+<meta name="description" content="Turning business knowledge into trusted context with Genie Ontology. A Stockholm Databricks User Group session." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="site.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 29 10 16 17 3 10Z' fill='%23FF3621'/%3E%3Cpath d='M3 15l13 7 13-7M3 21l13 7 13-7' stroke='%23FF3621' stroke-width='2.5' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+<!--SPRITE-->
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#/home" aria-label="Home">
+    <svg viewBox="0 0 32 32" class="brand-mark" aria-hidden="true"><path d="M16 3 29 10 16 17 3 10Z" fill="#FF3621"/><path d="M3 15l13 7 13-7M3 21l13 7 13-7" stroke="#FF3621" stroke-width="2.5" fill="none" stroke-linejoin="round"/></svg>
+    <span><strong>Databricks User Group</strong><em>Stockholm · Genie Ontology</em></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Chapters"></nav>
+  <div class="page-count" id="pageCount">1 / 6</div>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between light and dark theme">
+    <span class="ic moon"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg></span><span class="ic sun"><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg></span><span class="knob" id="themeKnob"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg></span>
+  </button>
+</header>
+
+<main id="main">
+
+<!-- ============================ HOME ============================ -->
+<section class="page" data-page="home">
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span> Stockholm Databricks User Group · 16 Dec 2026</span>
+      <h1>Turning business knowledge into <span class="hl">trusted context</span></h1>
+      <p class="lead">AI agents are good at reasoning but start out knowing nothing about your business. This session looks at why inconsistent definitions, not missing data, are what make agent answers unreliable, and how Genie Ontology builds a shared context layer that people and agents can both trust.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#/problem">Start the session <span aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#/home/3">See the agenda</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 520" class="cg">
+        <path class="e m" d="M260 260 L120 120"/><path class="e m" d="M260 260 L410 130"/><path class="e l" d="M260 260 L440 300"/>
+        <path class="e l" d="M260 260 L330 440"/><path class="e m" d="M260 260 L90 330"/><path class="e l" d="M120 120 L410 130"/><path class="e l" d="M90 330 L330 440"/>
+        <g class="n m"><rect x="52" y="98" width="150" height="44" rx="22"/><text x="127" y="125" text-anchor="middle">Active subscriber</text></g>
+        <g class="n m"><rect x="360" y="108" width="100" height="44" rx="22"/><text x="410" y="135" text-anchor="middle">Revenue</text></g>
+        <g class="n l"><rect x="392" y="278" width="96" height="44" rx="22"/><text x="440" y="305" text-anchor="middle">City</text></g>
+        <g class="n l"><rect x="282" y="418" width="96" height="44" rx="22"/><text x="330" y="445" text-anchor="middle">Ride</text></g>
+        <g class="n m"><rect x="30" y="308" width="120" height="44" rx="22"/><text x="90" y="335" text-anchor="middle">Fiscal year</text></g>
+        <g class="hub"><circle class="h" cx="260" cy="260" r="62"/><circle class="c" cx="260" cy="260" r="58"/><text x="260" y="266" text-anchor="middle">Member</text></g>
+        <g class="snip" style="animation-delay:.4s"><rect x="300" y="20" width="200" height="30" rx="8"/><text x="312" y="40">"FY starts in July"</text></g>
+        <g class="snip" style="animation-delay:.9s"><rect x="14" y="420" width="226" height="30" rx="8"/><text x="26" y="440">"excludes paused plans"</text></g>
+        <g class="snip" style="animation-delay:1.4s"><rect x="10" y="30" width="190" height="30" rx="8"/><text x="22" y="50">certified · gold</text></g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="event">
+    <div><small>Format</small><b>In person</b></div>
+    <div><small>Date</small><b>16 December 2026</b></div>
+    <div><small>Topic</small><b>Genie Ontology</b></div>
+    <div><small>Community</small><b><a href="https://usergroups.databricks.com/stockholm-databricks-user-group/" target="_blank" rel="noopener">Join the group ↗</a></b></div>
+  </div>
+
+  <div class="sthlm-wrap" aria-label="Illustrated Stockholm skyline">
+<!--STHLM-->
+    <div class="sthlm-copy">
+      <span class="eyebrow"><span class="dot"></span> <svg class="i" aria-hidden="true"><use href="#i-users"/></svg> Stockholm Databricks User Group</span>
+      <h2>Many islands, <span class="hl">one shared meaning</span></h2>
+      <p>Stockholm is fourteen islands joined by bridges. Business knowledge in most companies is spread out the same way, across teams, tables and tribal knowledge. A context layer is what connects it.</p>
+    </div>
+    <div class="sthlm-facts">
+      <div><b>14</b><small>islands</small></div>
+      <div><b>57</b><small>bridges</small></div>
+      <div><b>1</b><small>context layer</small></div>
+    </div>
+  </div>
+
+  <div id="agenda" class="topic-head">
+    <h2>Agenda</h2>
+    <p>Five chapters. Press → or a presenter clicker to move section by section, S to switch between slides and scrolling, F for full screen.</p>
+  </div>
+  <div class="agenda">
+    <a class="topic" href="#/problem" style="--c:#FF8A4C">
+      <span class="t-num">01</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg></span>
+      <h3>The meaning problem</h3>
+      <p>One question, three answers, and why AI agents make the problem worse.</p>
+      <span class="t-go">Open →</span>
+    </a>
+    <a class="topic" href="#/ontology" style="--c:#FFAB00">
+      <span class="t-num">02</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span>
+      <h3>What an ontology is</h3>
+      <p>Conceptual modeling vs. data modeling, and where Genie Ontology fits.</p>
+      <span class="t-go">Open →</span>
+    </a>
+    <a class="topic" href="#/context" style="--c:#4FA3FF">
+      <span class="t-num">03</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span>
+      <h3>The context layer</h3>
+      <p>Modeled knowledge (Metric Views, Pages, Domains) and learned ontology snippets.</p>
+      <span class="t-go">Open →</span>
+    </a>
+    <a class="topic" href="#/ontorank" style="--c:#00A972">
+      <span class="t-num">04</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>
+      <h3>OntoRank</h3>
+      <p>Follow one question as Genie gathers, ranks and filters the context it needs.</p>
+      <span class="t-go">Open →</span>
+    </a>
+    <a class="topic" href="#/demo" style="--c:#B57BFF">
+      <span class="t-num">05</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg></span>
+      <h3>Live demo</h3>
+      <p>Two Genie Agents, same data: one with raw tables, one with the context layer.</p>
+      <span class="t-go">Open →</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================ 01 PROBLEM ============================ -->
+<section class="page" data-page="problem" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#FF8A4C"><span class="dot"></span> 01 · The meaning problem</span>
+    <h1>The data is there. <span class="hl">The meaning isn't.</span></h1>
+    <p class="lead">Agents usually have the data they need. What they don't have is agreement on what that data means. People in a company disagree on definitions all the time, and AI agents have to guess where people would ask.</p>
+    <p class="tiny">Examples in this session use <b>Skärgård Cykel</b>, a made-up e-bike subscription company in Stockholm.</p>
+  </div>
+
+  <div class="ask-stage">
+    <div class="ask-q">
+      <p>"How many active subscribers do we have?"</p>
+      <button class="btn primary" id="askBtn" type="button">Ask three teams</button>
+    </div>
+    <div class="teams">
+      <div class="team wait" style="--c:#FF8A4C"><small>Sales</small><b data-v="8,920">0,000</b><p>Signed memberships in the CRM</p></div>
+      <div class="team wait" style="--c:#FFAB00"><small>Finance</small><b data-v="7,310">0,000</b><p>Members billed this month</p></div>
+      <div class="team wait" style="--c:#4FA3FF"><small>Fleet Ops</small><b data-v="10,450">00,000</b><p>Members with a bike checked out, including paused plans</p></div>
+    </div>
+    <p class="verdict" id="verdict"></p>
+  </div>
+  <p class="tiny">Nobody is lying and nobody made a calculation error. Each team used a system it trusts. People cope because they can ask each other, read the context and notice when a number looks off.</p>
+
+  <div class="ig-head"><span class="ig-kicker">Now add an AI agent</span><h2>"What's our average monthly revenue per active subscriber in Q2?"</h2><p>The question sounds simple. Here's what the agent needs to know to answer it, and what it actually finds.</p></div>
+  <table class="nv">
+    <thead><tr><th>What the agent needs</th><th></th><th>What the agent sees</th></tr></thead>
+    <tbody>
+      <tr><td><b>Revenue:</b> list price, after discounts, or recognized? Which one applies here?</td><td class="arrow">→</td><td><code>sub_billing_monthly</code> with columns <code>amt_list</code>, <code>amt_net</code>, <code>amt_recognized</code></td></tr>
+      <tr><td><b>Active subscriber:</b> has a bike, paid this month, or still within the commitment period?</td><td class="arrow">→</td><td><code>dim_member</code> with columns <code>active_ind</code>, <code>is_current</code>, <code>member_state</code></td></tr>
+      <tr><td><b>Source of truth:</b> which of the 30-odd billing tables is the trusted one?</td><td class="arrow">→</td><td><code>rev_q2_extract</code> with columns <code>rev</code>, <code>rev_v2</code>, <code>rev_final_ok</code></td></tr>
+    </tbody>
+  </table>
+  <div class="note" style="margin-top:14px"><b>The agent has to guess.</b> Its guesses can be plausible and still wrong, and two similar questions can get two different guesses. Adding capable agents that lack business context makes the meaning problem bigger, not smaller.</div>
+
+  <div class="ig-head"><span class="ig-kicker">Flip a card</span><h2>Same word, different meaning</h2><p>The same business term can mean different things depending on who's asking.</p></div>
+  <div class="flips">
+    <button class="flip" type="button" style="--c:#FF8A4C"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#FF8A4C"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><h3>"Active subscriber"</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag">Depends who you ask</span><p><b>Fleet Ops:</b> has a bike right now.<br/><b>Finance:</b> paid this month.</p><small>What about paused plans? Each team has its own answer.</small></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#FFAB00"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#FFAB00"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span><h3>"Churn"</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag gold">Three candidates</span><p>Cancelled, didn't renew, or paused?</p><small>Customer Care counts pauses as churn. Finance doesn't.</small></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#4FA3FF"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#4FA3FF"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><h3>"Summer season"</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag blue">Small, but everywhere</span><p>Does it start in April or in May?</p><small>One month's difference changes every season-over-season comparison.</small></div>
+    </div></button>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Why it matters</span><h2>When people and agents share meaning</h2><p>If people and agents agree on what terms mean in a given context, three things change.</p></div>
+  <div class="three">
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span><h3>More accurate</h3><p>When the agent doesn't have to guess, answers are more accurate. Less guesswork also means fewer reasoning steps, which cuts latency and cost.</p></div>
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h3>More trusted</h3><p>Similar questions get consistent answers. When business users trust the answers, they use the agent more and it becomes more valuable.</p></div>
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><h3>More productive</h3><p>Shared definitions help people too. Less time goes to reconciling numbers and clarifying terms, so more goes to the actual work.</p></div>
+  </div>
+
+  <div class="callout">
+    <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span>
+    <div><h3>This is a people problem first</h3><p>Technology can capture and govern shared meaning, but people still have to agree on what that meaning is. So start with the business teams and the definitions they rely on, not with the tool.</p></div>
+  </div>
+</section>
+
+<!-- ============================ 02 ONTOLOGY ============================ -->
+<section class="page" data-page="ontology" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#FFAB00"><span class="dot"></span> 02 · What an ontology is</span>
+    <h1>"We need an ontology." <span class="hl">But which one?</span></h1>
+    <p class="lead">People use the word for many things: a formal knowledge graph, a data model, a digital twin, or "the thing that will make our AI understand us." It's worth agreeing on a definition before building one.</p>
+  </div>
+
+  <div class="gruber" data-slide-title="An ontology, defined">
+    <blockquote>"An ontology is a specification of a <span class="w">conceptualization</span>."</blockquote>
+    <cite>Tom Gruber, 1993</cite>
+  </div>
+  <div class="flips" style="--cols:2;margin-top:14px">
+    <button class="flip" type="button" style="--c:#FF8A4C"><div class="flip-in">
+      <div class="flip-f"><span class="tag">Part 1</span><h3>Conceptualization</h3><span class="hint">↻ What does it mean?</span></div>
+      <div class="flip-b"><p>How we break the world into concepts based on observation and experience.</p><small>We do it all the time without noticing: customer, order, region.</small></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#4FA3FF"><div class="flip-in">
+      <div class="flip-f"><span class="tag blue">Part 2</span><h3>Specification</h3><span class="hint">↻ What does it mean?</span></div>
+      <div class="flip-b"><p>A clear, unambiguous description of those concepts.</p><small>Written down so that everyone, people and agents, understands them the same way.</small></div>
+    </div></button>
+  </div>
+  <p class="tiny">In short, an ontology writes down what a business's concepts are, so they mean the same thing to everyone who uses them.</p>
+
+  <div class="ig-head"><span class="ig-kicker">One level up</span><h2>Conceptual modeling, not data modeling</h2><p>Data teams are used to data modeling: tables, columns, keys and joins. Genie Ontology works one level above that and defines business concepts in the language the business uses.</p></div>
+  <div class="layers">
+    <div class="layer">
+      <div><h3>Conceptual model</h3><small>Business language · Genie Ontology</small></div>
+      <div class="chips">
+        <span class="chip">How do we define a Subscriber in this context?</span>
+        <span class="chip">Are there more specific types, such as private and corporate?</span>
+        <span class="chip">How are Subscriber and Bike related?</span>
+        <span class="chip">Is Finance's Subscriber the same as Fleet's?</span>
+      </div>
+    </div>
+    <div class="layer">
+      <div><h3>Data model</h3><small>Tables & SQL · data engineering</small></div>
+      <div class="chips">
+        <span class="chip"><code>dim_member</code></span><span class="chip"><code>fct_rides</code></span>
+        <span class="chip">primary &amp; foreign keys</span><span class="chip">join paths</span><span class="chip">pipelines</span>
+      </div>
+    </div>
+  </div>
+  <div class="equation"><span>Data</span><span class="op">+</span><span>Concepts</span><span class="op">=</span><span class="res">Context</span></div>
+
+  <div class="ig-head"><span class="ig-kicker">Scope</span><h2>What it's for, and what it isn't</h2></div>
+  <div class="fit">
+    <div class="fit-card yes">
+      <span class="tag" style="background:rgba(0,169,114,.2);color:var(--ok)">Built for</span>
+      <h3>Talk to Data</h3>
+      <p>Helping AI agents answer natural-language questions about enterprise data accurately, without missing important business context.</p>
+      <div class="tracks">
+        <div><b>Not train tracks</b>A rigid rule set breaks on the first question nobody anticipated.</div>
+        <div><b>A rich dictionary</b>The LLM orchestrates, and pulls in more context whenever a question needs it.</div>
+      </div>
+    </div>
+    <div class="fit-card no">
+      <span class="tag red">Not designed as</span>
+      <h3>Other things called "ontology"</h3>
+      <ul>
+        <li><b>A data or schema modeling tool.</b> That's still the data engineer's job, done in SQL.</li>
+        <li><b>A hierarchy visualizer</b> for drawing the business as a tree.</li>
+        <li><b>A digital twin</b>, or a model of real-world business processes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Knowledge check</span><h2>Good fit or not?</h2><p>Decide whether each request is a good fit for Genie Ontology. Lead with the use case, not the tool.</p></div>
+  <div class="quiz" id="quiz"></div>
+  <div class="score" id="quizScore"></div>
+</section>
+
+<!-- ============================ 03 CONTEXT LAYER ============================ -->
+<section class="page" data-page="context" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#4FA3FF"><span class="dot"></span> 03 · The context layer</span>
+    <h1>How do you build a <span class="hl">context layer?</span></h1>
+    <p class="lead">To answer business questions accurately, an agent needs two kinds of context: how the data works, and what the business means. Genie Ontology combines the knowledge you model on purpose with knowledge it learns from assets you already have.</p>
+  </div>
+
+  <div class="ctx2">
+    <div class="ctx-card ctx-m">
+      <div class="ctx-top"><span class="ctx-ic"><svg class="i" aria-hidden="true"><use href="#i-db"/></svg></span><div><b>How the data works</b><small>Which data to use and how it joins</small></div></div>
+      <ul>
+        <li><b>Metric Views</b>: certified, reusable definitions of key business metrics in Unity Catalog</li>
+        <li>Measures, dimensions and the joins between them, defined once</li>
+        <li>Every agent, dashboard and SQL query uses the same calculation</li>
+      </ul>
+      <p class="ctx-foot">Answers "how do I calculate it?"</p>
+    </div>
+    <div class="ctx-plus">+</div>
+    <div class="ctx-card ctx-l">
+      <div class="ctx-top"><span class="ctx-ic"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span><div><b>What the business means</b><small>What terms mean and how they relate</small></div></div>
+      <ul>
+        <li><b>Pages</b>: the business glossary, with authoritative concepts and taxonomies</li>
+        <li><b>Domains</b>: assets grouped by business unit, region or function</li>
+        <li>Owners, review and certification show what to trust</li>
+      </ul>
+      <p class="ctx-foot">Answers "what do we mean by it?"</p>
+    </div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">The big picture</span><h2>A business-aware map of the organization</h2><p>Genie Ontology is the unified context layer between your data and the agents that use it. Select a numbered marker to explore it.</p></div>
+  <div class="arch-wrap">
+    <div class="ig-frame">
+      <svg class="ig arch-svg" id="archSvg" viewBox="0 0 1000 470" role="img" aria-label="Sources feed modeled and learned ontology; OntoRank selects context for Genie and other agents">
+        <defs><marker id="arA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" class="ar-fill"/></marker></defs>
+        <text x="24" y="34" class="t-kick">SOURCES</text>
+        <g><rect x="24" y="50" width="220" height="70" rx="14" class="src"/><use href="#i-lake" x="40" y="62" width="20" height="20" class="i-use"/><text x="68" y="78" class="t-b">Lakehouse data</text><text x="40" y="104" class="t-s">tables · volumes · federated</text></g>
+        <g><rect x="24" y="134" width="220" height="104" rx="14" class="src"/><use href="#i-laptop" x="40" y="146" width="20" height="20" class="i-use"/><text x="68" y="162" class="t-b">Workspace assets</text><text x="40" y="188" class="t-s">notebooks · queries · dashboards</text><text x="40" y="208" class="t-s">pipelines · models · agents</text></g>
+        <g><rect x="24" y="252" width="220" height="70" rx="14" class="src"/><use href="#i-doc" x="40" y="264" width="20" height="20" class="i-use"/><text x="68" y="280" class="t-b">Business knowledge</text><text x="40" y="306" class="t-s">documents · apps · wikis</text></g>
+        <g><rect x="24" y="336" width="220" height="70" rx="14" class="src"/><use href="#i-users" x="40" y="348" width="20" height="20" class="i-use"/><text x="68" y="364" class="t-b">Your experts</text><text x="40" y="390" class="t-s">owners · reviewers · certifiers</text></g>
+
+        <text x="300" y="34" class="t-kick">GENIE ONTOLOGY</text>
+        <g><rect x="300" y="50" width="290" height="160" rx="16" class="mod"/><use href="#i-book" x="318" y="66" width="22" height="22" class="i-use lava-i"/><text x="350" y="84" class="t-b">Modeled ontology</text><text x="318" y="114" class="t-s">explicitly defined business semantics</text><text x="318" y="144" class="t-s">• Metric Views</text><text x="318" y="166" class="t-s">• Pages (business glossary)</text><text x="318" y="188" class="t-s">• Domains &amp; certification</text></g>
+        <g><rect x="300" y="232" width="290" height="174" rx="16" class="lrn"/><use href="#i-sparkle" x="318" y="248" width="22" height="22" class="i-use blue-i"/><text x="350" y="266" class="t-b">Learned ontology</text><text x="318" y="296" class="t-s">automatically discovered context</text><text x="318" y="326" class="t-s">• ontology snippets</text><text x="318" y="348" class="t-s">• permission-aware</text><text x="318" y="370" class="t-s">• continuously updated</text></g>
+        <path d="M246 85 C 272 85 274 130 298 130" class="ig-arrow on-lava" marker-end="url(#arA)"/>
+        <path d="M246 186 C 272 186 274 300 298 300" class="ig-arrow on-blue" marker-end="url(#arA)"/>
+        <path d="M246 287 C 272 287 274 320 298 320" class="ig-arrow on-blue" marker-end="url(#arA)"/>
+        <path d="M246 371 C 272 371 274 160 298 160" class="ig-arrow on-lava" marker-end="url(#arA)"/>
+
+        <g><rect x="630" y="160" width="140" height="140" rx="70" class="rank"/><use href="#i-target" x="686" y="182" width="28" height="28" class="i-use on-lava-i"/><text x="700" y="236" text-anchor="middle" class="rank-t">OntoRank</text><text x="700" y="256" text-anchor="middle" class="rank-s">authority · relevance</text><text x="700" y="272" text-anchor="middle" class="rank-s">· permissions</text></g>
+        <path d="M592 130 C 612 130 610 200 630 210" class="ig-arrow on" marker-end="url(#arA)"/>
+        <path d="M592 320 C 612 320 610 260 630 250" class="ig-arrow on" marker-end="url(#arA)"/>
+        <circle r="5" class="pkt red"><animateMotion dur="1.6s" repeatCount="indefinite" path="M592 130 C 612 130 610 200 630 210"/></circle>
+        <circle r="5" class="pkt blue"><animateMotion dur="1.6s" begin="-.8s" repeatCount="indefinite" path="M592 320 C 612 320 610 260 630 250"/></circle>
+
+        <text x="810" y="34" class="t-kick">USED BY</text>
+        <g><rect x="806" y="110" width="176" height="52" rx="12" class="node"/><use href="#i-chat" x="822" y="126" width="20" height="20" class="i-use"/><text x="852" y="142" class="t-b">Genie</text></g>
+        <g><rect x="806" y="176" width="176" height="52" rx="12" class="node"/><use href="#i-users" x="822" y="192" width="20" height="20" class="i-use"/><text x="852" y="208" class="t-b">People</text></g>
+        <g><rect x="806" y="242" width="176" height="52" rx="12" class="node dashed"/><use href="#i-plug" x="822" y="258" width="20" height="20" class="i-use"/><text x="852" y="274" class="t-b">Any agent or app</text></g>
+        <path d="M772 220 C 790 220 788 136 804 136" class="ig-arrow on" marker-end="url(#arA)"/>
+        <path d="M772 230 C 790 230 788 202 804 202" class="ig-arrow on" marker-end="url(#arA)"/>
+        <path d="M772 240 C 790 240 788 268 804 268" class="ig-arrow on dash-v" marker-end="url(#arA)"/>
+        <text x="894" y="320" text-anchor="middle" class="t-s">via standard interfaces such as MCP</text>
+
+        <g class="hs" data-hs="sources" tabindex="0"><circle class="ring" cx="236" cy="56" r="13"/><circle cx="236" cy="56" r="13"/><text x="236" y="61" text-anchor="middle">1</text></g>
+        <g class="hs" data-hs="modeled" tabindex="0"><circle class="ring" cx="580" cy="58" r="13"/><circle cx="580" cy="58" r="13"/><text x="580" y="63" text-anchor="middle">2</text></g>
+        <g class="hs" data-hs="learned" tabindex="0"><circle class="ring" cx="580" cy="240" r="13"/><circle cx="580" cy="240" r="13"/><text x="580" y="245" text-anchor="middle">3</text></g>
+        <g class="hs" data-hs="rank" tabindex="0"><circle class="ring" cx="752" cy="174" r="13"/><circle cx="752" cy="174" r="13"/><text x="752" y="179" text-anchor="middle">4</text></g>
+        <g class="hs" data-hs="use" tabindex="0"><circle class="ring" cx="972" cy="116" r="13"/><circle cx="972" cy="116" r="13"/><text x="972" y="121" text-anchor="middle">5</text></g>
+      </svg>
+    </div>
+    <div class="arch-detail" id="archDetail" aria-live="polite"></div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Modeled knowledge</span><h2>Define it once, reuse it everywhere</h2><p>Modeled knowledge is context your teams define on purpose, then review and certify.</p></div>
+  <div class="modeled">
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span><h3>Metric Views</h3><p>A Unity Catalog object that defines business metrics in one place. Instead of every analyst writing their own "revenue" (and getting slightly different numbers), you define it once and reuse it in every agent, dashboard and query.</p></div>
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Pages</h3><p>A business glossary for people and agents: authoritative concepts, taxonomies and the relationships between them. Owners and review keep it current and trustworthy.</p></div>
+    <div class="card"><span class="c-ic"><svg class="i" aria-hidden="true"><use href="#i-blocks"/></svg></span><h3>Domains</h3><p>Assets grouped by business unit, region or function, so each team's vocabulary stays precise and context stays scoped to the people it applies to.</p></div>
+  </div>
+
+  <div class="mv-split">
+    <div class="mock">
+      <div class="mock-bar"><i></i><i></i><i></i><span>metric view · example</span></div>
+      <div class="mv-tabs"><button class="active" data-mv="def" type="button">define</button><button data-mv="use" type="button">query</button></div>
+<pre class="code" data-mvp="def"><span class="k">CREATE VIEW</span> mobility.metrics.revenue_per_subscriber
+<span class="k">WITH METRICS LANGUAGE YAML AS</span> $$
+<span class="n">version</span>: 1.1
+<span class="n">source</span>: mobility.gold.sub_billing_monthly
+<span class="n">dimensions</span>:
+  - <span class="n">name</span>: <span class="s">Fiscal Quarter</span>
+    <span class="n">expr</span>: fiscal_quarter     <span class="c"># FY starts in July</span>
+  - <span class="n">name</span>: <span class="s">City</span>
+    <span class="n">expr</span>: home_city
+<span class="n">measures</span>:
+  - <span class="n">name</span>: <span class="s">Net Revenue</span>
+    <span class="n">expr</span>: SUM(amt_net)       <span class="c"># after discounts</span>
+  - <span class="n">name</span>: <span class="s">Active Subscribers</span>
+    <span class="n">expr</span>: COUNT(DISTINCT member_id)
+           FILTER (WHERE paid_this_month)
+  - <span class="n">name</span>: <span class="s">Revenue per Active Subscriber</span>
+    <span class="n">expr</span>: MEASURE(`Net Revenue`)
+          / MEASURE(`Active Subscribers`)
+$$</pre>
+<pre class="code" data-mvp="use" hidden><span class="c">-- Every tool gets the same answer</span>
+<span class="k">SELECT</span>
+  `Fiscal Quarter`,
+  `City`,
+  <span class="k">MEASURE</span>(`Revenue per Active Subscriber`)
+<span class="k">FROM</span> mobility.metrics.revenue_per_subscriber
+<span class="k">WHERE</span> `Fiscal Quarter` = <span class="s">'FY27-Q2'</span>
+<span class="k">GROUP BY ALL</span>;</pre>
+    </div>
+    <div class="info">
+      <p class="card-line">The "revenue per active subscriber" question, answered once.</p>
+      <dl>
+        <dt>Before</dt><dd>The agent picks among <code>amt_list</code>, <code>amt_net</code> and <code>amt_recognized</code>, and among three "active" flags.</dd>
+        <dt>After</dt><dd>The metric view records the agreed choices: revenue after discounts, paying subscribers, fiscal quarters.</dd>
+        <dt>Why it helps</dt><dd>Genie, dashboards and SQL all read the same definition, so an AI answer and a dashboard tile agree.</dd>
+      </dl>
+      <p class="tiny">Illustrative example. Check the Metric Views documentation for the current syntax.</p>
+    </div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Learned knowledge</span><h2>What an ontology snippet looks like</h2><p>Ontology snippets are small pieces of business knowledge that Genie learns from assets you already have. Flip each card to see the kind of knowledge it captures.</p></div>
+  <div class="flips" style="--cols:4">
+    <button class="flip" type="button" style="--c:#FF8A4C"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#FF8A4C"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><h3>"Fiscal year starts in July."</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag">Business rule</span><p>It changes the answer to every "this year" or "last quarter" question.</p></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#FFAB00"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#FFAB00"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span><h3>"Churn metrics exclude paused memberships."</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag gold">Metric definition</span><p>It tells the agent what to count, and what not to.</p></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#00A972"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#00A972"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><h3>"Certified billing figures are in <code>gold_billing.monthly</code>."</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag" style="background:rgba(0,169,114,.2);color:var(--ok)">Authoritative source</span><p>It points the agent to the trusted data.</p></div>
+    </div></button>
+    <button class="flip" type="button" style="--c:#B57BFF"><div class="flip-in">
+      <div class="flip-f"><span class="t-icon" style="--c:#B57BFF"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg></span><h3>"<code>fleet_status_final_v3_REAL</code> has the current bike locations."</h3><span class="hint">↻ Flip</span></div>
+      <div class="flip-b"><span class="tag violet">Tribal knowledge</span><p>The kind of thing only people on the team know, until Genie learns it.</p></div>
+    </div></button>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Better together</span><h2>Learned context becomes modeled context</h2><p>You don't have to write everything by hand. Let the system find knowledge, have experts review it, and certify what matters most.</p></div>
+  <div class="flywheel">
+    <div><span>01 · LEARN</span><b>Discover</b><p>Snippets are learned from notebooks, queries, dashboards and documents.</p></div>
+    <div><span>02 · REVIEW</span><b>Curate</b><p>Domain owners check what was learned. An agent can draft the edits.</p></div>
+    <div><span>03 · PROMOTE</span><b>Model</b><p>Important knowledge becomes Metric Views and Pages.</p></div>
+    <div><span>04 · TRUST</span><b>Certify</b><p>Certified context ranks higher and grounds more answers.</p></div>
+  </div>
+</section>
+
+<!-- ============================ 04 ONTORANK ============================ -->
+<section class="page" data-page="ontorank" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#00A972"><span class="dot"></span> 04 · OntoRank</span>
+    <h1>Picking the <span class="hl">right context</span> for each question</h1>
+    <p class="lead">With thousands of snippets and definitions available, Genie has to choose the right ones for each question. OntoRank does that choosing, much as PageRank ranks pages in web search. Follow one question through the four steps.</p>
+  </div>
+
+  <div class="or">
+    <div class="or-steps" id="orSteps">
+      <button class="or-step" data-step="0" type="button"><span>1</span><b>Gather</b><small>Everything this user may see</small></button>
+      <button class="or-step" data-step="1" type="button"><span>2</span><b>Rank</b><small>By authority and usefulness</small></button>
+      <button class="or-step" data-step="2" type="button"><span>3</span><b>Filter</b><small>Keep what fits this question</small></button>
+      <button class="or-step" data-step="3" type="button"><span>4</span><b>Answer</b><small>In the company's own terms</small></button>
+      <div class="or-ctrl"><button class="btn ghost" id="orReset" type="button">↺ Reset</button><button class="btn primary" id="orNext" type="button">Next step →</button></div>
+    </div>
+    <div class="or-main">
+      <div class="or-q"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><div><small>Question from a growth manager</small>"Why did the first-ride rate fall in May even though new memberships went up?"</div></div>
+      <div class="or-narr" id="orNarr"></div>
+      <div class="pool" id="orPool" data-step="-1"></div>
+      <div id="orAnswer"></div>
+    </div>
+  </div>
+  <p class="tiny">The snippets, scores and numbers here are illustrative and simplified to show the idea. They don't describe the real ranking algorithm.</p>
+
+  <div class="ig-head"><span class="ig-kicker">What drives the ranking</span><h2>Signals of authority and usefulness</h2></div>
+  <div class="facts">
+    <div class="fact"><span class="fact-ic"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><b>Certification</b><p>Certified Pages and Metric Views outrank unreviewed notes.</p></div>
+    <div class="fact"><span class="fact-ic"><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg></span><b>Popularity</b><p>Assets that many people use and rely on carry more weight.</p></div>
+    <div class="fact"><span class="fact-ic"><svg class="i" aria-hidden="true"><use href="#i-idcard"/></svg></span><b>Who wrote it</b><p>Context from domain owners and experts counts for more.</p></div>
+    <div class="fact"><span class="fact-ic"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span><b>Permissions</b><p>Users only get context they are allowed to see. Context never widens access.</p></div>
+  </div>
+</section>
+
+<!-- ============================ 05 DEMO ============================ -->
+<section class="page" data-page="demo" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#B57BFF"><span class="dot"></span> 05 · Live demo</span>
+    <h1>Same data, same questions. <span class="hl">With and without context.</span></h1>
+  </div>
+  <div class="demo-setup">
+    <div class="ds-card">
+      <span class="ig-kicker">Scenario</span>
+      <h3>A retail company</h3>
+      <div class="er">
+        <span class="er-n">customers</span><i></i><span class="er-n">orders</span><i></i><span class="er-n">order_lines</span><i></i><span class="er-n">products</span>
+      </div>
+      <p class="ds-sub">The data is realistic, and messy:</p>
+      <ul class="messy">
+        <li><b>Cryptic column names and coded values</b><code>ord_sts_cd = 'X'</code> <code>c_rgn</code> <code>amt_lc</code></li>
+        <li><b>Cancelled, returned and completed orders</b> all in the same table</li>
+        <li><b>Hidden internal test accounts</b> mixed in with real customers</li>
+      </ul>
+    </div>
+    <div class="ds-card">
+      <span class="ig-kicker">Two Genie Agents over the same data</span>
+      <div class="agents2">
+        <div class="ag before"><span class="tag red">Before</span><b>Raw tables only</b><p>No descriptions, no definitions, no context.</p></div>
+        <div class="ag-vs">vs</div>
+        <div class="ag after"><span class="tag" style="background:rgba(0,169,114,.2);color:var(--ok)">After</span><b>Same tables + context layer</b><p>Descriptions, metric view, glossary pages, instructions.</p></div>
+      </div>
+      <p class="ds-sub">One fixed set of business questions, asked to both:</p>
+      <div class="qset">
+        <span><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg> Revenue</span>
+        <span><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg> Regional performance</span>
+        <span><svg class="i" aria-hidden="true"><use href="#i-users"/></svg> Active customers</span>
+        <span><svg class="i" aria-hidden="true"><use href="#i-idcard"/></svg> Segment metrics</span>
+        <span><svg class="i" aria-hidden="true"><use href="#i-blocks"/></svg> Category metrics</span>
+        <span><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg> Return rate</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Built live</span><h2>What we add, step by step</h2><p>Each step adds one layer of context to the AFTER agent. Click a step, or add them one at a time.</p></div>
+  <div class="build">
+    <div class="build-steps" id="buildSteps">
+      <button type="button" class="bs" data-b="1"><span>1</span><div><b>Table and column descriptions, governed tags, primary and foreign keys</b><small>Teaches Genie what the data means and how the tables connect</small></div></button>
+      <button type="button" class="bs" data-b="2"><span>2</span><div><b>A metric view</b><small>Teaches Genie how each KPI is calculated and which records count</small></div></button>
+      <button type="button" class="bs" data-b="3"><span>3</span><div><b>Business glossary pages</b><small>Teaches Genie the business vocabulary and agreed definitions</small></div></button>
+      <button type="button" class="bs" data-b="4"><span>4</span><div><b>Genie Agent instructions and examples</b><small>Teaches Genie how to answer for this audience</small></div></button>
+      <div class="or-ctrl"><button class="btn ghost" id="buildReset" type="button">↺ Raw tables</button><button class="btn primary" id="buildNext" type="button">Add step 1 →</button></div>
+    </div>
+    <div class="stack-wrap">
+      <div class="stack" id="stack">
+        <div class="lay l4" data-l="4"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg> Instructions &amp; examples</div>
+        <div class="lay l3" data-l="3"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> Glossary pages</div>
+        <div class="lay l2" data-l="2"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg> Metric view</div>
+        <div class="lay l1" data-l="1"><svg class="i" aria-hidden="true"><use href="#i-type"/></svg> Descriptions, tags &amp; keys</div>
+        <div class="lay l0"><svg class="i" aria-hidden="true"><use href="#i-db"/></svg> Raw tables: customers · orders · order_lines · products</div>
+      </div>
+      <div class="knows" id="knows"></div>
+    </div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Results</span><h2>Before and after</h2></div>
+  <div class="ba">
+    <table class="ba-t">
+      <thead><tr><th></th><th class="b">Before</th><th class="a">After</th></tr></thead>
+      <tbody>
+        <tr><td>How Genie reads the data</td><td class="b">Guesses from column names</td><td class="a">Uses documented meanings</td></tr>
+        <tr><td>Business rules</td><td class="b">Missing or improvised</td><td class="a">Applied from governed definitions</td></tr>
+        <tr><td>Test and cancelled data</td><td class="b">Counted in the results</td><td class="a">Excluded automatically</td></tr>
+        <tr><td>Coded values</td><td class="b">Misread, so filters return nothing</td><td class="a">Decoded correctly</td></tr>
+        <tr class="score-row"><td>Accuracy on the benchmark questions</td><td class="b"><b class="big" data-to="0">0</b> of 6</td><td class="a"><b class="big" data-to="6">0</b> of 6</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="takeaway">Same data, same questions, same AI. <span class="hl">The only difference is context.</span></p>
+
+  <div class="ig-head"><span class="ig-kicker">Keep learning</span><h2>Resources</h2></div>
+  <div class="res-links">
+    <a class="topic" href="https://docs.databricks.com/aws/en/genie/" target="_blank" rel="noopener" style="--c:#FF8A4C;min-height:0"><span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Genie documentation</h3><p>Concepts, setup and best practices.</p><span class="t-go">docs.databricks.com ↗</span></a>
+    <a class="topic" href="https://docs.databricks.com/aws/en/metric-views/" target="_blank" rel="noopener" style="--c:#FFAB00;min-height:0"><span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-bars"/></svg></span><h3>Metric Views</h3><p>Define business metrics once in Unity Catalog.</p><span class="t-go">docs.databricks.com ↗</span></a>
+    <a class="topic" href="https://usergroups.databricks.com/stockholm-databricks-user-group/" target="_blank" rel="noopener" style="--c:#4FA3FF;min-height:0"><span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Stockholm Databricks User Group</h3><p>Join for upcoming meetups and talks.</p><span class="t-go">usergroups.databricks.com ↗</span></a>
+  </div>
+
+  <div class="qa">
+    <span class="eyebrow"><span class="dot"></span> Q&amp;A</span>
+    <h2>Questions? <span class="hl">Let's talk meaning.</span></h2>
+    <p>Which business term causes the most arguments at your company? Bring it to the discussion. Tack!</p>
+    <a class="btn primary" href="#/home">Back to start</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="pager">
+  <a class="pg prev" id="prevBtn" href="#/home"><span>←</span><div><small>Previous</small><b id="prevLbl">Home</b></div></a>
+  <div class="dots" id="dots"></div>
+  <a class="pg next" id="nextBtn" href="#/problem"><div><small>Next</small><b id="nextLbl">The meaning problem</b></div><span>→</span></a>
+</footer>
+<p class="disclaimer">Community session content. Examples, names and numbers are illustrative. Product capabilities and availability vary by release and workspace; check the Databricks documentation for current details.</p>
+
+<svg class="foot-sky" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><use href="#city" width="1200" height="280"/></svg>
+
+<script src="skyline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

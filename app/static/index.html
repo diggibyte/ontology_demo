@@ -125,7 +125,7 @@
 
   <div id="agenda" class="topic-head">
     <h2>Agenda</h2>
-    <p>Five chapters. Press → or a presenter clicker to move section by section, S to switch between slides and scrolling, F for full screen.</p>
+    <p>Six chapters. Press → or a presenter clicker to move section by section, S to switch between slides and scrolling, F for full screen.</p>
   </div>
   <div class="agenda">
     <a class="topic" href="#/problem" style="--c:#FF8A4C">
@@ -161,6 +161,13 @@
       <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg></span>
       <h3>Live demo</h3>
       <p>Two Genie Agents, same data: one with raw tables, one with the context layer.</p>
+      <span class="t-go">Open →</span>
+    </a>
+    <a class="topic" href="#/prod" style="--c:#FF3621">
+      <span class="t-num">06</span>
+      <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>
+      <h3>In production</h3>
+      <p>A P&amp;L Genie space on SAP data, with row-level security, for 200+ users.</p>
       <span class="t-go">Open →</span>
     </a>
   </div>
@@ -597,6 +604,173 @@ $$</pre>
     <h2>Questions? <span class="hl">Let's talk meaning.</span></h2>
     <p>Which business term causes the most arguments at your company? Bring it to the discussion. Tack!</p>
     <div class="hero-cta" style="justify-content:center"><a class="btn primary" href="#/join">Join the community →</a><a class="btn ghost" href="#/home">Back to start</a></div>
+  </div>
+</section>
+
+<!-- ============================ 06 IN PRODUCTION ============================ -->
+<section class="page" data-page="prod" hidden>
+  <div class="page-head">
+    <span class="eyebrow" style="--c:#B57BFF"><span class="dot"></span> 06 · In production</span>
+    <h1>A P&amp;L Genie space for <span class="hl">200+ users</span></h1>
+    <p class="lead">A global manufacturer's finance team asks Genie about actuals, budget, forecast and open orders. The data comes from SAP and local mapping files. It is modeled once in the gold layer, secured with row-level security, and defined in a Metric View. One Genie space now serves more than 200 users, and the plan is to reach 1,000.</p>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Business view</span><h2>From SAP to a trusted answer</h2><p>One P&amp;L, one set of definitions, and every user sees only their slice. Select a numbered marker to explore it.</p></div>
+  <div class="arch-wrap">
+    <div class="ig-frame">
+      <svg class="ig arch-svg" id="bizSvg" viewBox="0 0 1000 470" role="img" aria-label="SAP ECC, SAP master data and mapping files feed one P&amp;L model, filtered by row-level security and exposed through certified KPIs to a Genie space for finance users">
+        <defs><marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" class="ar-fill"/></marker></defs>
+
+        <text x="24" y="34" class="t-kick">WHERE THE NUMBERS COME FROM</text>
+        <g><rect x="24" y="50" width="220" height="70" rx="14" class="src"/><use href="#i-db" x="40" y="62" width="20" height="20" class="i-use"/><text x="68" y="78" class="t-b">SAP ECC</text><text x="40" y="104" class="t-s">financial postings · open orders</text></g>
+        <g><rect x="24" y="134" width="220" height="70" rx="14" class="src"/><use href="#i-book" x="40" y="146" width="20" height="20" class="i-use"/><text x="68" y="162" class="t-b">SAP MDR</text><text x="40" y="188" class="t-s">accounts · companies · products</text></g>
+        <g><rect x="24" y="218" width="220" height="70" rx="14" class="src"/><use href="#i-doc" x="40" y="230" width="20" height="20" class="i-use"/><text x="68" y="246" class="t-b">Local mapping files</text><text x="40" y="272" class="t-s">hierarchies · channel mappings</text></g>
+
+        <text x="290" y="34" class="t-kick">ONE VERSION OF THE P&amp;L</text>
+        <g><rect x="290" y="50" width="210" height="238" rx="16" class="mod"/><use href="#i-layers" x="306" y="66" width="22" height="22" class="i-use lava-i"/><text x="338" y="84" class="t-b">One P&amp;L model</text><text x="306" y="110" class="t-s">combined and reconciled once</text>
+          <g><rect x="306" y="126" width="178" height="30" rx="15" class="chip"/><circle cx="324" cy="141" r="5" style="fill:var(--green)"/><text x="338" y="146" class="chip-t">Actual</text></g>
+          <g><rect x="306" y="164" width="178" height="30" rx="15" class="chip"/><circle cx="324" cy="179" r="5" style="fill:var(--gold)"/><text x="338" y="184" class="chip-t">Budget</text></g>
+          <g><rect x="306" y="202" width="178" height="30" rx="15" class="chip"/><circle cx="324" cy="217" r="5" style="fill:var(--blue)"/><text x="338" y="222" class="chip-t">Forecast</text></g>
+          <g><rect x="306" y="240" width="178" height="30" rx="15" class="chip"/><circle cx="324" cy="255" r="5" style="fill:var(--violet)"/><text x="338" y="260" class="chip-t">Open orders</text></g>
+        </g>
+        <path d="M246 85 C 268 85 266 150 288 150" class="ig-arrow on-lava" marker-end="url(#arB)"/>
+        <path d="M246 169 L 288 169" class="ig-arrow on-lava" marker-end="url(#arB)"/>
+        <path d="M246 253 C 268 253 266 188 288 188" class="ig-arrow on-lava" marker-end="url(#arB)"/>
+
+        <text x="540" y="34" class="t-kick">EVERYONE SEES THEIR SLICE</text>
+        <g><rect x="540" y="50" width="200" height="238" rx="16" class="rls"/><use href="#i-shield" x="556" y="66" width="22" height="22" class="i-use lava-i"/><text x="588" y="84" class="t-b">Row-level security</text><text x="556" y="110" class="t-s">based on your AD group</text>
+          <g><rect x="556" y="126" width="168" height="30" rx="15" class="chip"/><use href="#i-lock" x="568" y="133" width="16" height="16" class="i-use lava-i"/><text x="592" y="146" class="chip-t">Line account</text></g>
+          <g><rect x="556" y="164" width="168" height="30" rx="15" class="chip"/><use href="#i-lock" x="568" y="171" width="16" height="16" class="i-use lava-i"/><text x="592" y="184" class="chip-t">Company</text></g>
+          <g><rect x="556" y="202" width="168" height="30" rx="15" class="chip"/><use href="#i-lock" x="568" y="209" width="16" height="16" class="i-use lava-i"/><text x="592" y="222" class="chip-t">Product</text></g>
+          <g><rect x="556" y="240" width="168" height="30" rx="15" class="chip"/><use href="#i-lock" x="568" y="247" width="16" height="16" class="i-use lava-i"/><text x="592" y="260" class="chip-t">Sales channel</text></g>
+        </g>
+        <path d="M502 169 L 538 169" class="ig-arrow on-lava" marker-end="url(#arB)"/>
+
+        <text x="780" y="34" class="t-kick">ASK IN PLAIN LANGUAGE</text>
+        <g><rect x="780" y="50" width="196" height="64" rx="12" class="node"/><use href="#i-bars" x="796" y="62" width="20" height="20" class="i-use"/><text x="824" y="78" class="t-b">Certified KPIs</text><text x="796" y="102" class="t-s">revenue · margin · variance</text></g>
+        <g><rect x="780" y="134" width="196" height="64" rx="12" class="node"/><use href="#i-chat" x="796" y="146" width="20" height="20" class="i-use"/><text x="824" y="162" class="t-b">Genie space</text><text x="796" y="186" class="t-s">answers in finance terms</text></g>
+        <g><rect x="780" y="218" width="196" height="70" rx="12" class="node"/><use href="#i-users" x="796" y="230" width="20" height="20" class="i-use"/><text x="824" y="246" class="t-b">Finance users</text><text x="796" y="272" class="t-s">controllers · sales · leaders</text></g>
+        <path d="M742 169 C 760 169 760 82 778 82" class="ig-arrow on" marker-end="url(#arB)"/>
+        <path d="M878 116 L 878 132" class="ig-arrow on" marker-end="url(#arB)"/>
+        <path d="M878 216 L 878 200" class="ig-arrow on" marker-end="url(#arB)"/>
+        <circle r="5" class="pkt red"><animateMotion dur="1.6s" repeatCount="indefinite" path="M502 169 L 538 169"/></circle>
+        <circle r="5" class="pkt"><animateMotion dur="1.6s" begin="-.8s" repeatCount="indefinite" path="M742 169 C 760 169 760 82 778 82"/></circle>
+
+        <text x="24" y="326" class="t-kick">SAME QUESTION, DIFFERENT SLICE</text>
+        <g><rect x="24" y="338" width="476" height="48" rx="24" class="panel"/><use href="#i-chat" x="42" y="352" width="20" height="20" class="i-use blue-i"/><text x="72" y="367" class="hi">"Gross margin vs budget for my company, Q3?"</text></g>
+        <g><rect x="540" y="338" width="210" height="48" rx="12" class="node"/><text x="556" y="358" class="t-b2">Controller, Sweden</text><text x="556" y="376" class="t-s">sees Swedish companies only</text></g>
+        <g><rect x="766" y="338" width="210" height="48" rx="12" class="node"/><text x="782" y="358" class="t-b2">Lead, Retail channel</text><text x="782" y="376" class="t-s">sees Retail rows only</text></g>
+        <path d="M502 362 L 538 362" class="ig-arrow on" marker-end="url(#arB)"/>
+
+        <g><rect x="24" y="404" width="952" height="56" rx="14" class="panel"/>
+          <text x="44" y="430" class="t-b">200+ users today</text>
+          <text x="44" y="449" class="t-s">same space · same definitions · same security</text>
+          <rect x="360" y="420" width="470" height="12" rx="6" class="track"/>
+          <rect x="360" y="420" width="94" height="12" rx="6" class="bar-green grow"/>
+          <text x="360" y="451" class="t-s">200</text><text x="830" y="451" text-anchor="end" class="t-s">1,000</text>
+          <text x="956" y="436" text-anchor="end" class="t-b gold-t">1,000 planned</text>
+        </g>
+
+        <g class="hs" data-hs="sources" tabindex="0"><circle class="ring" cx="236" cy="56" r="13"/><circle cx="236" cy="56" r="13"/><text x="236" y="61" text-anchor="middle">1</text></g>
+        <g class="hs" data-hs="pnl" tabindex="0"><circle class="ring" cx="492" cy="56" r="13"/><circle cx="492" cy="56" r="13"/><text x="492" y="61" text-anchor="middle">2</text></g>
+        <g class="hs" data-hs="rls" tabindex="0"><circle class="ring" cx="732" cy="56" r="13"/><circle cx="732" cy="56" r="13"/><text x="732" y="61" text-anchor="middle">3</text></g>
+        <g class="hs" data-hs="ask" tabindex="0"><circle class="ring" cx="968" cy="56" r="13"/><circle cx="968" cy="56" r="13"/><text x="968" y="61" text-anchor="middle">4</text></g>
+        <g class="hs" data-hs="slice" tabindex="0"><circle class="ring" cx="968" cy="342" r="13"/><circle cx="968" cy="342" r="13"/><text x="968" y="347" text-anchor="middle">5</text></g>
+        <g class="hs" data-hs="scale" tabindex="0"><circle class="ring" cx="968" cy="410" r="13"/><circle cx="968" cy="410" r="13"/><text x="968" y="415" text-anchor="middle">6</text></g>
+      </svg>
+    </div>
+    <div class="arch-detail" id="bizDetail" aria-live="polite"></div>
+  </div>
+
+  <div class="ig-head"><span class="ig-kicker">Technical view</span><h2>The lakehouse behind the space</h2><p>Medallion layers in Unity Catalog, a row filter on the gold fact, and a Metric View that Genie queries as the signed-in user. Select a numbered marker to explore it.</p></div>
+  <div class="arch-wrap">
+    <div class="ig-frame">
+      <svg class="ig arch-svg" id="techSvg" viewBox="0 0 1000 490" role="img" aria-label="SAP ECC, SAP MDR and mapping files land in bronze and silver, are modeled as a gold P&amp;L star schema with a row filter, defined in a Metric View and queried by a Genie space on a serverless SQL warehouse">
+        <defs><marker id="arC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" class="ar-fill"/></marker></defs>
+
+        <rect x="178" y="46" width="688" height="304" rx="18" class="uc-frame"/>
+        <text x="194" y="372" class="t-tag blue-t">UNITY CATALOG · lineage · permissions · row filters</text>
+
+        <text x="16" y="30" class="t-kick">SOURCES</text>
+        <g><rect x="16" y="60" width="148" height="84" rx="12" class="src"/><use href="#i-db" x="28" y="72" width="18" height="18" class="i-use"/><text x="52" y="86" class="t-b">SAP ECC</text><text x="28" y="112" class="t-s">FI/CO postings</text><text x="28" y="130" class="t-s">SD open orders</text></g>
+        <g><rect x="16" y="156" width="148" height="84" rx="12" class="src"/><use href="#i-book" x="28" y="168" width="18" height="18" class="i-use"/><text x="52" y="182" class="t-b">SAP MDR</text><text x="28" y="208" class="t-s">master data</text><text x="28" y="226" class="t-s">accounts · products</text></g>
+        <g><rect x="16" y="252" width="148" height="84" rx="12" class="src"/><use href="#i-doc" x="28" y="264" width="18" height="18" class="i-use"/><text x="52" y="278" class="t-b">Mapping files</text><text x="28" y="304" class="t-s">CSV / Excel</text><text x="28" y="322" class="t-s">in a UC Volume</text></g>
+        <text x="16" y="372" class="t-s">ingest: SAP extract</text><text x="16" y="390" class="t-s">· Auto Loader for files</text>
+
+        <text x="190" y="30" class="t-kick">BRONZE → SILVER</text>
+        <g><rect x="190" y="60" width="140" height="120" rx="12" class="src"/><use href="#i-lake" x="202" y="72" width="18" height="18" class="i-use"/><text x="226" y="86" class="t-b">Bronze</text><text x="202" y="114" class="t-s">raw landing,</text><text x="202" y="132" class="t-s">as delivered</text></g>
+        <g><rect x="190" y="216" width="140" height="120" rx="12" class="src"/><use href="#i-wrench" x="202" y="228" width="18" height="18" class="i-use"/><text x="226" y="242" class="t-b">Silver</text><text x="202" y="270" class="t-s">cleansed, conformed</text><text x="202" y="288" class="t-s">currency · calendar</text><text x="202" y="306" class="t-s">mappings applied</text></g>
+        <path d="M166 102 C 178 102 176 110 188 110" class="ig-arrow on-lava" marker-end="url(#arC)"/>
+        <path d="M166 198 C 178 198 176 130 188 130" class="ig-arrow on-lava" marker-end="url(#arC)"/>
+        <path d="M166 294 C 178 294 176 150 188 150" class="ig-arrow on-lava" marker-end="url(#arC)"/>
+        <path d="M260 182 L 260 214" class="ig-arrow on" marker-end="url(#arC)"/>
+
+        <text x="354" y="30" class="t-kick">GOLD · P&amp;L MODEL</text>
+        <g><rect x="354" y="60" width="176" height="276" rx="14" class="mod"/><use href="#i-layers" x="366" y="72" width="18" height="18" class="i-use lava-i"/><text x="390" y="86" class="t-b">Star schema</text>
+          <rect x="368" y="102" width="148" height="56" rx="10" class="node"/><text x="380" y="124" class="t-b2 mono">fact_pnl</text><text x="380" y="146" class="t-s">ACT · BUD · FC · OO</text>
+          <path d="M378 160 L 378 290" class="sep"/>
+          <rect x="390" y="172" width="126" height="26" rx="8" class="chip"/><text x="400" y="190" class="t-s mono">dim_account</text>
+          <rect x="390" y="208" width="126" height="26" rx="8" class="chip"/><text x="400" y="226" class="t-s mono">dim_company</text>
+          <rect x="390" y="244" width="126" height="26" rx="8" class="chip"/><text x="400" y="262" class="t-s mono">dim_product</text>
+          <rect x="390" y="280" width="126" height="26" rx="8" class="chip"/><text x="400" y="298" class="t-s mono">dim_channel</text>
+          <path d="M378 185 L 390 185 M378 221 L 390 221 M378 257 L 390 257 M378 293 L 390 293" class="sep"/>
+        </g>
+        <path d="M332 276 C 344 276 342 130 352 130" class="ig-arrow on-lava" marker-end="url(#arC)"/>
+
+        <text x="554" y="30" class="t-kick">ROW-LEVEL SECURITY</text>
+        <g><rect x="554" y="60" width="156" height="276" rx="14" class="rls"/><use href="#i-shield" x="566" y="72" width="18" height="18" class="i-use lava-i"/><text x="590" y="86" class="t-b">Row filter</text>
+          <rect x="566" y="102" width="132" height="56" rx="10" class="node"/><text x="578" y="124" class="t-b2 mono">rls_mapping</text><text x="578" y="146" class="t-s">AD group → values</text>
+          <text x="566" y="182" class="t-s">filters fact_pnl on</text>
+          <rect x="566" y="194" width="132" height="26" rx="13" class="chip"/><text x="578" y="212" class="t-s">line account</text>
+          <rect x="566" y="226" width="132" height="26" rx="13" class="chip"/><text x="578" y="244" class="t-s">company</text>
+          <rect x="566" y="258" width="132" height="26" rx="13" class="chip"/><text x="578" y="276" class="t-s">product</text>
+          <rect x="566" y="290" width="132" height="26" rx="13" class="chip"/><text x="578" y="308" class="t-s">sales channel</text>
+        </g>
+        <path d="M532 130 L 552 130" class="lock-line" marker-end="url(#arC)"/>
+
+        <text x="730" y="30" class="t-kick">SEMANTIC</text>
+        <g><rect x="730" y="60" width="124" height="276" rx="14" class="mod"/><use href="#i-bars" x="742" y="72" width="18" height="18" class="i-use lava-i"/><text x="766" y="86" class="t-b">Metric View</text>
+          <text x="742" y="112" class="t-s mono hi">pnl_metrics</text>
+          <text x="742" y="140" class="t-kick">MEASURES</text>
+          <text x="742" y="160" class="t-s">Revenue</text><text x="742" y="178" class="t-s">COGS</text><text x="742" y="196" class="t-s">Gross margin</text><text x="742" y="214" class="t-s">Var. vs BUD / FC</text>
+          <text x="742" y="244" class="t-kick">DIMENSIONS</text>
+          <text x="742" y="264" class="t-s">4 RLS dimensions</text><text x="742" y="282" class="t-s">period · scenario</text>
+        </g>
+        <path d="M712 198 L 728 198" class="ig-arrow on" marker-end="url(#arC)"/>
+
+        <text x="870" y="30" class="t-kick">CONSUME</text>
+        <g><rect x="870" y="60" width="114" height="84" rx="12" class="node"/><use href="#i-chat" x="882" y="72" width="18" height="18" class="i-use"/><text x="906" y="86" class="t-b">Genie</text><text x="882" y="112" class="t-s">space on the</text><text x="882" y="130" class="t-s">Metric View</text></g>
+        <g><rect x="870" y="156" width="114" height="84" rx="12" class="node"/><use href="#i-cpu" x="882" y="168" width="18" height="18" class="i-use"/><text x="906" y="182" class="t-b">SQL WH</text><text x="882" y="208" class="t-s">serverless,</text><text x="882" y="226" class="t-s">autoscaling</text></g>
+        <g><rect x="870" y="252" width="114" height="84" rx="12" class="node"/><use href="#i-users" x="882" y="264" width="18" height="18" class="i-use"/><text x="906" y="278" class="t-b">Users</text><text x="882" y="304" class="t-s">200+ → 1,000</text><text x="882" y="322" class="t-s">Entra ID groups</text></g>
+        <path d="M856 198 C 864 198 860 102 868 102" class="ig-arrow on" marker-end="url(#arC)"/>
+        <path d="M927 146 L 927 154" class="ig-arrow on"/>
+        <path d="M927 242 L 927 250" class="ig-arrow on"/>
+        <circle r="5" class="pkt red"><animateMotion dur="1.8s" repeatCount="indefinite" path="M332 276 C 344 276 342 130 352 130"/></circle>
+        <circle r="5" class="pkt"><animateMotion dur="1.8s" begin="-.9s" repeatCount="indefinite" path="M856 198 C 864 198 860 102 868 102"/></circle>
+
+        <text x="16" y="420" class="t-kick">IDENTITY FLOW · EVERY QUESTION</text>
+        <g><rect x="16" y="430" width="176" height="52" rx="12" class="panel"/><text x="30" y="452" class="t-b2">① User asks</text><text x="30" y="471" class="t-s">in the Genie space</text></g>
+        <g><rect x="214" y="430" width="176" height="52" rx="12" class="panel"/><text x="228" y="452" class="t-b2">② Genie runs SQL</text><text x="228" y="471" class="t-s">as that user</text></g>
+        <g><rect x="412" y="430" width="176" height="52" rx="12" class="panel"/><text x="426" y="452" class="t-b2">③ Unity Catalog</text><text x="426" y="471" class="t-s">applies the row filter</text></g>
+        <g><rect x="610" y="430" width="176" height="52" rx="12" class="panel"/><text x="624" y="452" class="t-b2">④ AD groups</text><text x="624" y="471" class="t-s">decide allowed values</text></g>
+        <g><rect x="808" y="430" width="176" height="52" rx="12" class="panel"/><text x="822" y="452" class="t-b2">⑤ Answer</text><text x="822" y="471" class="t-s">with allowed rows only</text></g>
+        <path d="M193 456 L 212 456 M391 456 L 410 456 M589 456 L 608 456 M787 456 L 806 456" class="ig-arrow on" marker-end="url(#arC)"/>
+
+        <g class="hs" data-hs="sources" tabindex="0"><circle class="ring" cx="158" cy="46" r="13"/><circle cx="158" cy="46" r="13"/><text x="158" y="51" text-anchor="middle">1</text></g>
+        <g class="hs" data-hs="medallion" tabindex="0"><circle class="ring" cx="324" cy="46" r="13"/><circle cx="324" cy="46" r="13"/><text x="324" y="51" text-anchor="middle">2</text></g>
+        <g class="hs" data-hs="gold" tabindex="0"><circle class="ring" cx="524" cy="46" r="13"/><circle cx="524" cy="46" r="13"/><text x="524" y="51" text-anchor="middle">3</text></g>
+        <g class="hs" data-hs="rls" tabindex="0"><circle class="ring" cx="704" cy="46" r="13"/><circle cx="704" cy="46" r="13"/><text x="704" y="51" text-anchor="middle">4</text></g>
+        <g class="hs" data-hs="mv" tabindex="0"><circle class="ring" cx="848" cy="46" r="13"/><circle cx="848" cy="46" r="13"/><text x="848" y="51" text-anchor="middle">5</text></g>
+        <g class="hs" data-hs="consume" tabindex="0"><circle class="ring" cx="978" cy="46" r="13"/><circle cx="978" cy="46" r="13"/><text x="978" y="51" text-anchor="middle">6</text></g>
+        <g class="hs" data-hs="identity" tabindex="0"><circle class="ring" cx="978" cy="430" r="13"/><circle cx="978" cy="430" r="13"/><text x="978" y="435" text-anchor="middle">7</text></g>
+      </svg>
+    </div>
+    <div class="arch-detail" id="techDetail" aria-live="polite"></div>
+  </div>
+
+  <div class="callout">
+    <span class="t-icon"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span>
+    <div><h3>Model once, secure once, define once</h3><p>The P&amp;L is modeled once in gold. Access is secured once in Unity Catalog. The KPIs are defined once in a Metric View. That is why one Genie space can grow from 200 to 1,000 users without copies, per-team spaces or conflicting numbers.</p></div>
   </div>
 </section>
 

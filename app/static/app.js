@@ -6,6 +6,7 @@
     { id: "context", label: "The context layer", nav: "03 Context layer" },
     { id: "ontorank", label: "OntoRank", nav: "04 OntoRank" },
     { id: "demo", label: "Live demo", nav: "05 Demo" },
+    { id: "prod", label: "In production", nav: "06 Production" },
     { id: "join", label: "Join the community", nav: "Join" },
   ];
   const $ = (s, el = document) => el.querySelector(s);
@@ -233,18 +234,56 @@
     use: { tag: ["violet", "5 · Used by"], h: "One context layer for every consumer", p: "Genie answers in the company's own terms, and other agents and apps can use the same context instead of re-encoding business logic in prompts.",
       li: ["Genie experiences", "People browsing and maintaining definitions", "Your own agents and apps, through standard interfaces such as MCP where supported"] },
   };
-  const showArch = k => {
-    const a = ARCH[k];
-    $$("#archSvg .hs").forEach(g => g.classList.toggle("on", g.dataset.hs === k));
-    const d = $("#archDetail");
-    d.innerHTML = `<span class="tag ${a.tag[0]}">${a.tag[1]}</span><h3>${a.h}</h3><p>${a.p}</p><ul>${a.li.map(x => `<li>${x}</li>`).join("")}</ul>`;
-    restartAnim(d);
+  // Numbered markers in an SVG diagram that fill a detail panel next to it.
+  const hotspots = (svgSel, detailSel, data, first) => {
+    const show = k => {
+      const a = data[k];
+      $$(`${svgSel} .hs`).forEach(g => g.classList.toggle("on", g.dataset.hs === k));
+      const d = $(detailSel);
+      d.innerHTML = `<span class="tag ${a.tag[0]}">${a.tag[1]}</span><h3>${a.h}</h3><p>${a.p}</p><ul>${a.li.map(x => `<li>${x}</li>`).join("")}</ul>`;
+      restartAnim(d);
+    };
+    $$(`${svgSel} .hs`).forEach(g => {
+      g.addEventListener("click", () => show(g.dataset.hs));
+      g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(g.dataset.hs); } });
+    });
+    show(first);
   };
-  $$("#archSvg .hs").forEach(g => {
-    g.addEventListener("click", () => showArch(g.dataset.hs));
-    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); showArch(g.dataset.hs); } });
-  });
-  showArch("sources");
+  hotspots("#archSvg", "#archDetail", ARCH, "sources");
+
+  /* ---------------- In production: P&L Genie space ---------------- */
+  const BIZ = {
+    sources: { tag: ["", "1 · Sources"], h: "Three systems, one P&L", p: "The numbers finance already owns, from the systems it already uses.",
+      li: ["SAP ECC: financial postings and open orders", "SAP MDR: master data for accounts, companies and products", "Local mapping files: account hierarchies and sales channel mappings"] },
+    pnl: { tag: ["red", "2 · One P&L"], h: "One version of the P&L", p: "Actual, budget, forecast and open orders are combined and reconciled once in the gold layer, so they compare like for like.",
+      li: ["Same accounts, companies, products and channels for every scenario", "Actual vs budget and actual vs forecast without manual exports", "Open orders show what is coming next"] },
+    rls: { tag: ["red", "3 · Row-level security"], h: "Everyone sees their slice", p: "Access follows your AD group. One space serves everyone, with no copies per team.",
+      li: ["Filtered by line account, company, product and sales channel", "A country controller sees their companies, a channel lead sees their channel", "Joining or leaving a group changes access automatically"] },
+    ask: { tag: ["violet", "4 · Ask"], h: "Ask in plain language", p: "Revenue, gross margin and variance are certified KPIs, defined once. Genie and dashboards give the same number.",
+      li: ["Questions in finance terms, not table names", "Controllers, sales and leadership use the same space", "Answers show the logic behind them"] },
+    slice: { tag: ["blue", "5 · Same question"], h: "Same question, different slice", p: "Two people ask the same question. Each gets a correct answer for the data they are allowed to see.",
+      li: ["The definition of gross margin doesn't change", "The rows behind it depend on who is asking", "No one has to remember which filter to apply"] },
+    scale: { tag: ["gold", "6 · Scale"], h: "200+ users today, 1,000 planned", p: "Growth means adding people to AD groups, not building new spaces or new reports.",
+      li: ["Same space, same definitions, same security", "Onboarding a new team means mapping their AD group", "Certified KPIs keep answers consistent as usage grows"] },
+  };
+  const TECH = {
+    sources: { tag: ["", "1 · Sources"], h: "SAP ECC, SAP MDR and mapping files", p: "Transactional, master and mapping data arrive on their own schedules.",
+      li: ["SAP ECC: FI/CO postings for actuals, SD for open orders", "SAP MDR: account, company and product master data", "Mapping files (CSV / Excel) land in a Unity Catalog Volume", "Ingested with an SAP extract, and Auto Loader for files"] },
+    medallion: { tag: ["", "2 · Bronze → Silver"], h: "Land raw, then conform", p: "Bronze keeps data as delivered. Silver cleans and conforms it, so gold only models.",
+      li: ["Bronze: raw landing, replayable", "Silver: currency conversion, fiscal calendar, mappings applied", "Built with Lakeflow declarative pipelines on a schedule"] },
+    gold: { tag: ["red", "3 · Gold"], h: "A P&L star schema", p: "One conformed fact with a scenario column, joined to shared dimensions.",
+      li: ["fact_pnl: scenario = ACT, BUD, FC or OO (open orders)", "dim_account, dim_company, dim_product, dim_channel", "The same dimensions drive both analysis and security"] },
+    rls: { tag: ["red", "4 · Row filter"], h: "Row-level security in Unity Catalog", p: "A row filter function on fact_pnl checks the caller's groups against a mapping table.",
+      li: ["rls_mapping: AD group → allowed line accounts, companies, products, channels", "The filter uses is_account_group_member() for the current user", "Enforced for Genie, SQL and dashboards alike", "Groups are synced from Entra ID with SCIM"] },
+    mv: { tag: ["gold", "5 · Metric View"], h: "pnl_metrics: certified definitions", p: "The Metric View sits on the filtered gold tables and defines the KPIs once.",
+      li: ["Measures: revenue, COGS, gross margin, variance vs budget and forecast", "Dimensions: the four RLS dimensions, period and scenario", "Also feeds Genie Ontology as modeled context"] },
+    consume: { tag: ["violet", "6 · Consume"], h: "A Genie space on a serverless SQL warehouse", p: "Genie queries the Metric View. The warehouse scales with the number of users.",
+      li: ["Serverless SQL warehouse with autoscaling", "Query results are cached, so repeated questions are fast", "Sized for 200+ users today and 1,000 planned"] },
+    identity: { tag: ["blue", "7 · Identity flow"], h: "Every query runs as the user", p: "Genie passes the signed-in user's identity to the warehouse, so the row filter always sees who is asking.",
+      li: ["No shared service account in the query path", "The same rules apply in Genie, SQL editor and dashboards", "Audit logs show who saw which data"] },
+  };
+  hotspots("#bizSvg", "#bizDetail", BIZ, "sources");
+  hotspots("#techSvg", "#techDetail", TECH, "sources");
 
   /* ---------------- Metric view tabs ---------------- */
   $$("[data-mv]").forEach(b => b.addEventListener("click", () => {
